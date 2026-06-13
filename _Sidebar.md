@@ -24,7 +24,8 @@
 &nbsp; • [Input](Input "Input") \
 &nbsp; • [Button](Button "Button") \
 &nbsp; • [ColorPicker](ColorPicker "ColorPicker") \
-&nbsp; • [ColorOverrides](ColorOverrides "ColorOverrides") \
+&nbsp; • [ColorPalette](ColorPalette "ColorPalette") \
+&nbsp; • [ColorOverrides](ColorOverrides "ColorOverrides Legacy Alias") \
 &nbsp; • [SoundDropdown](SoundDropdown "SoundDropdown") \
 &nbsp; • [CheckboxDropdown](CheckboxDropdown "CheckboxDropdown") \
 &nbsp; • [ReorderList](ReorderList "ReorderList") \
@@ -42,4 +43,5 @@
 &nbsp; • [Nested Database Values](Nested-Database-Values "Nested Database Values") \
 &nbsp; • [Search and New Badges](Search-And-New-Badges "Search and New Badges") \
 &nbsp; • [Runtime Refresh](Runtime-Refresh "Runtime Refresh") \
-&nbsp; • [Support Links](Support-Links "Support Links")
+&nbsp; • [Support Links](Support-Links "Support Links") \
+&nbsp; • [Theme Colors](Theme-Colors "Theme Colors")

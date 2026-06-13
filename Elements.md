@@ -38,7 +38,8 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | [Input](Input) | Text, numeric, or multiline input. |
 | [Button](Button) | Action row. |
 | [ColorPicker](ColorPicker) | Single color value. |
-| [ColorOverrides](ColorOverrides) | Multiple keyed color overrides. |
+| [ColorPalette](ColorPalette) | Multiple keyed colors in one row. |
+| [ColorOverrides](ColorOverrides) | Legacy alias for ColorPalette. |
 | [SoundDropdown](SoundDropdown) | Single sound choice with preview support. |
 | [CheckboxDropdown](CheckboxDropdown) | Boolean setting plus related dropdown. |
 | [ReorderList](ReorderList) | Ordered editable list. |
@@ -63,7 +64,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | Free text or number entry | [Input](Input) |
 | Run an action instead of storing a setting | [Button](Button) |
 | Store one color | [ColorPicker](ColorPicker) |
-| Store several keyed colors | [ColorOverrides](ColorOverrides) |
+| Store several keyed colors | [ColorPalette](ColorPalette) |
 | Pick and preview a sound | [SoundDropdown](SoundDropdown) |
 | Toggle plus related mode/threshold | [CheckboxDropdown](CheckboxDropdown) |
 | Let users reorder entries | [ReorderList](ReorderList) |

@@ -46,6 +46,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Input](Input)
 - [Button](Button)
 - [ColorPicker](ColorPicker)
+- [ColorPalette](ColorPalette)
 - [ColorOverrides](ColorOverrides)
 - [SoundDropdown](SoundDropdown)
 - [CheckboxDropdown](CheckboxDropdown)
@@ -66,6 +67,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Search and New Badges](Search-And-New-Badges)
 - [Runtime Refresh](Runtime-Refresh)
 - [Support Links](Support-Links)
+- [Theme Colors](Theme-Colors)
 
 ## [Principles][Top]
 
