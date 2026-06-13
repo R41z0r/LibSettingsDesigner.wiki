@@ -187,8 +187,8 @@ app:RegisterControl("interface.action-bars", {
 })
 ```
 
-Core fields are documented in [Field Glossary](../Field-Glossary.md). Element
-specific fields are documented under [Elements](../Elements/Elements.md).
+Core fields are documented in [Field Glossary](Field-Glossary). Element
+specific fields are documented under [Elements](Elements).
 
 ### `app:RegisterPageNote(pageID, data)`
 
@@ -241,7 +241,7 @@ app:RegisterLegacyControl({
 })
 ```
 
-See [Wrapper Bridge Pattern](../Examples/Wrapper-Bridge-Pattern.md).
+See [Wrapper Bridge Pattern](Wrapper-Bridge-Pattern).
 
 ## [Lookup and Navigation Methods][Top]
 

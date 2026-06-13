@@ -23,7 +23,7 @@ LibSettingsDesigner. Use it when creating examples, reviewing docs, or adding a
 new setting to a host addon.
 
 For full behavior and examples, use the dedicated element pages under
-[Elements](Elements/Elements.md).
+[Elements](Elements).
 
 ## [App Fields][Top]
 
@@ -226,20 +226,20 @@ app:RegisterControl("interface.names", {
 
 | Element | Key fields | Reference |
 | :------ | :--------- | :-------- |
-| Toggle | `default`, `getValue`, `setValue`, `parentCheck` | [Toggle](Elements/Toggle.md) |
-| Slider | `min`, `max`, `step`, `formatter`, `suffix` | [Slider](Elements/Slider.md) |
-| Dropdown | `list`, `options`, `orderList`, `listFunc`, `optionfunc`, `menuHeight` | [Dropdown](Elements/Dropdown.md) |
-| MultiDropdown | `getSelection`, `setSelection`, `isSelectedFunc`, `setSelectedFunc` | [MultiDropdown](Elements/MultiDropdown.md) |
-| Input | `numeric`, `min`, `max`, `maxChars`, `multiline`, `readOnly` | [Input](Elements/Input.md) |
-| Button | `buttonText`, `onClick`, `setValue` | [Button](Elements/Button.md) |
-| ColorPicker | `hasOpacity`, `colorizeLabel`, `callback` | [ColorPicker](Elements/ColorPicker.md) |
-| ColorOverrides | `entries`, `getColor`, `setColor`, `getDefaultColor` | [ColorOverrides](Elements/ColorOverrides.md) |
-| SoundDropdown | `soundResolver`, `previewSoundFunc`, `playbackChannel` | [SoundDropdown](Elements/SoundDropdown.md) |
-| CheckboxDropdown | `dropdownKey`, `dropdownList`, `dropdownOrder`, `dropdownDefault` | [CheckboxDropdown](Elements/CheckboxDropdown.md) |
-| ReorderList | `getEntries`, `moveEntry`, `removeEntry`, `setEntryFormat` | [ReorderList](Elements/ReorderList.md) |
-| Notes | `note`, `notes`, `richNote`, `richNotes`, `blocks` | [Notes](Elements/Notes.md) |
-| Dashboard | `hero`, `cards`, `status`, `features`, `newEntries` | [Dashboard](Elements/Dashboard.md) |
-| InfoPage | `layout = "info"`, `content`, `entries` | [InfoPage](Elements/InfoPage.md) |
+| Toggle | `default`, `getValue`, `setValue`, `parentCheck` | [Toggle](Toggle) |
+| Slider | `min`, `max`, `step`, `formatter`, `suffix` | [Slider](Slider) |
+| Dropdown | `list`, `options`, `orderList`, `listFunc`, `optionfunc`, `menuHeight` | [Dropdown](Dropdown) |
+| MultiDropdown | `getSelection`, `setSelection`, `isSelectedFunc`, `setSelectedFunc` | [MultiDropdown](MultiDropdown) |
+| Input | `numeric`, `min`, `max`, `maxChars`, `multiline`, `readOnly` | [Input](Input) |
+| Button | `buttonText`, `onClick`, `setValue` | [Button](Button) |
+| ColorPicker | `hasOpacity`, `colorizeLabel`, `callback` | [ColorPicker](ColorPicker) |
+| ColorOverrides | `entries`, `getColor`, `setColor`, `getDefaultColor` | [ColorOverrides](ColorOverrides) |
+| SoundDropdown | `soundResolver`, `previewSoundFunc`, `playbackChannel` | [SoundDropdown](SoundDropdown) |
+| CheckboxDropdown | `dropdownKey`, `dropdownList`, `dropdownOrder`, `dropdownDefault` | [CheckboxDropdown](CheckboxDropdown) |
+| ReorderList | `getEntries`, `moveEntry`, `removeEntry`, `setEntryFormat` | [ReorderList](ReorderList) |
+| Notes | `note`, `notes`, `richNote`, `richNotes`, `blocks` | [Notes](Notes) |
+| Dashboard | `hero`, `cards`, `status`, `features`, `newEntries` | [Dashboard](Dashboard) |
+| InfoPage | `layout = "info"`, `content`, `entries` | [InfoPage](InfoPage) |
 
 ## [Alias Rules][Top]
 

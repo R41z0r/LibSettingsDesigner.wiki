@@ -25,7 +25,7 @@ This page creates the smallest useful LibSettingsDesigner integration:
 - one slider
 - one slash command to open the UI
 
-For a larger sample, see [Complete Settings Center](Examples/Complete-Settings-Center.md).
+For a larger sample, see [Complete Settings Center](Complete-Settings-Center).
 
 ## [1. Load the Library][Top]
 
@@ -190,13 +190,13 @@ ConfigUI:Open(app, "general.core", "scale")
 
 ## [Next Reading][Top]
 
-- [Architecture](Architecture.md)
-- [Field Glossary](Field-Glossary.md)
-- [Config API](API/Config-API.md)
-- [UI API](API/UI-API.md)
-- [Elements](Elements/Elements.md)
-- [Complete Settings Center](Examples/Complete-Settings-Center.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Architecture](Architecture)
+- [Field Glossary](Field-Glossary)
+- [Config API](Config-API)
+- [UI API](UI-API)
+- [Elements](Elements)
+- [Complete Settings Center](Complete-Settings-Center)
+- [Troubleshooting](Troubleshooting)
 
 [//]: # (Links)
 [Top]: #Top

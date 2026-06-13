@@ -18,52 +18,52 @@ wrapper bridges, documenting elements, or validating changes.
 
 | Page | Use it for |
 | :--- | :--------- |
-| [Architecture](Architecture.md) | Mental model, data flow, runtime boundaries. |
-| [Vendoring](Vendoring.md) | Folder layout, TOC/XML loading, assets, LibStub rules. |
-| [Quick Start](Quick-Start.md) | Smallest useful copy/paste setup. |
-| [Field Glossary](Field-Glossary.md) | Field names, aliases, value/default/visibility rules. |
-| [Troubleshooting](Troubleshooting.md) | Common failures and fixes. |
-| [Validation](Validation.md) | Checks and handoff template. |
+| [Architecture](Architecture) | Mental model, data flow, runtime boundaries. |
+| [Vendoring](Vendoring) | Folder layout, TOC/XML loading, assets, LibStub rules. |
+| [Quick Start](Quick-Start) | Smallest useful copy/paste setup. |
+| [Field Glossary](Field-Glossary) | Field names, aliases, value/default/visibility rules. |
+| [Troubleshooting](Troubleshooting) | Common failures and fixes. |
+| [Validation](Validation) | Checks and handoff template. |
 
 ## [Reference][Top]
 
 | Page | Use it for |
 | :--- | :--------- |
-| [Config API](API/Config-API.md) | App/category/page/group/control registration and value model. |
-| [UI API](API/UI-API.md) | Opening, toggling, frame state, refresh rules. |
-| [Elements](Elements/Elements.md) | All rendered element types. |
-| [Examples](Examples/Examples.md) | Copyable patterns and samples. |
+| [Config API](Config-API) | App/category/page/group/control registration and value model. |
+| [UI API](UI-API) | Opening, toggling, frame state, refresh rules. |
+| [Elements](Elements) | All rendered element types. |
+| [Examples](Examples) | Copyable patterns and samples. |
 
 ## [Element Pages][Top]
 
-- [Category](Elements/Category.md)
-- [Page](Elements/Page.md)
-- [Group](Elements/Group.md)
-- [Toggle](Elements/Toggle.md)
-- [Slider](Elements/Slider.md)
-- [Dropdown](Elements/Dropdown.md)
-- [MultiDropdown](Elements/MultiDropdown.md)
-- [Input](Elements/Input.md)
-- [Button](Elements/Button.md)
-- [ColorPicker](Elements/ColorPicker.md)
-- [ColorOverrides](Elements/ColorOverrides.md)
-- [SoundDropdown](Elements/SoundDropdown.md)
-- [CheckboxDropdown](Elements/CheckboxDropdown.md)
-- [ReorderList](Elements/ReorderList.md)
-- [Notes](Elements/Notes.md)
-- [Dashboard](Elements/Dashboard.md)
-- [InfoPage](Elements/InfoPage.md)
+- [Category](Category)
+- [Page](Page)
+- [Group](Group)
+- [Toggle](Toggle)
+- [Slider](Slider)
+- [Dropdown](Dropdown)
+- [MultiDropdown](MultiDropdown)
+- [Input](Input)
+- [Button](Button)
+- [ColorPicker](ColorPicker)
+- [ColorOverrides](ColorOverrides)
+- [SoundDropdown](SoundDropdown)
+- [CheckboxDropdown](CheckboxDropdown)
+- [ReorderList](ReorderList)
+- [Notes](Notes)
+- [Dashboard](Dashboard)
+- [InfoPage](InfoPage)
 
 ## [Examples][Top]
 
-- [Minimal Addon](Examples/Minimal-Addon.md)
-- [Complete Settings Center](Examples/Complete-Settings-Center.md)
-- [Wrapper Bridge Pattern](Examples/Wrapper-Bridge-Pattern.md)
-- [Dependent Controls](Examples/Dependent-Controls.md)
-- [Dynamic Dropdowns](Examples/Dynamic-Dropdowns.md)
-- [Nested Database Values](Examples/Nested-Database-Values.md)
-- [Search and New Badges](Examples/Search-And-New-Badges.md)
-- [Runtime Refresh](Examples/Runtime-Refresh.md)
+- [Minimal Addon](Minimal-Addon)
+- [Complete Settings Center](Complete-Settings-Center)
+- [Wrapper Bridge Pattern](Wrapper-Bridge-Pattern)
+- [Dependent Controls](Dependent-Controls)
+- [Dynamic Dropdowns](Dynamic-Dropdowns)
+- [Nested Database Values](Nested-Database-Values)
+- [Search and New Badges](Search-And-New-Badges)
+- [Runtime Refresh](Runtime-Refresh)
 
 ## [Principles][Top]
 

@@ -272,13 +272,13 @@ control callbacks, or wrapper helper updates.
 
 | Extension point | Use it for | Documentation |
 | :-------------- | :--------- | :------------ |
-| `opts.dashboard` | Dashboard hero/cards/status/features/new entries. | [Dashboard](Elements/Dashboard.md) |
-| `layout = "info"` and `content` | Static help/reference pages. | [InfoPage](Elements/InfoPage.md) |
-| `note`, `notes`, `richNote`, `richNotes` | Hover help and rich explanations. | [Notes](Elements/Notes.md) |
-| `keywords`, `searchtags` | Search aliases and discoverability. | [Search and New Badges](Examples/Search-And-New-Badges.md) |
-| `newTagID` + `opts.isNewTag` | New-feature badges. | [Search and New Badges](Examples/Search-And-New-Badges.md) |
-| legacy registration methods | Bridge existing addon settings wrappers. | [Wrapper Bridge Pattern](Examples/Wrapper-Bridge-Pattern.md) |
-| `getSize`/`setSize`, `getLocked`/`setLocked` | Persist settings window state. | [UI API](API/UI-API.md) |
+| `opts.dashboard` | Dashboard hero/cards/status/features/new entries. | [Dashboard](Dashboard) |
+| `layout = "info"` and `content` | Static help/reference pages. | [InfoPage](InfoPage) |
+| `note`, `notes`, `richNote`, `richNotes` | Hover help and rich explanations. | [Notes](Notes) |
+| `keywords`, `searchtags` | Search aliases and discoverability. | [Search and New Badges](Search-And-New-Badges) |
+| `newTagID` + `opts.isNewTag` | New-feature badges. | [Search and New Badges](Search-And-New-Badges) |
+| legacy registration methods | Bridge existing addon settings wrappers. | [Wrapper Bridge Pattern](Wrapper-Bridge-Pattern) |
+| `getSize`/`setSize`, `getLocked`/`setLocked` | Persist settings window state. | [UI API](UI-API) |
 
 ## [Boundaries][Top]
 
