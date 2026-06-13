@@ -21,6 +21,7 @@
 | [Runtime Refresh](Runtime-Refresh) | Updating rendered rows after external state changes. |
 | [Support Links](Support-Links) | Discord, GitHub, Ko-fi, website, and support buttons on an info page. |
 | [Theme Colors](Theme-Colors) | Global UI chrome color overrides with per-key fallback to defaults. |
+| [Theme Borders](Theme-Borders) | Backdrop border asset overrides with per-zone fallback to defaults. |
 
 ## [Suggested Reading Order][Top]
 

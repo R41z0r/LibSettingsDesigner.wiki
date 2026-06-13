@@ -44,4 +44,5 @@
 &nbsp; • [Search and New Badges](Search-And-New-Badges "Search and New Badges") \
 &nbsp; • [Runtime Refresh](Runtime-Refresh "Runtime Refresh") \
 &nbsp; • [Support Links](Support-Links "Support Links") \
-&nbsp; • [Theme Colors](Theme-Colors "Theme Colors")
+&nbsp; • [Theme Colors](Theme-Colors "Theme Colors") \
+&nbsp; • [Theme Borders](Theme-Borders "Theme Borders")

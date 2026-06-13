@@ -68,6 +68,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Runtime Refresh](Runtime-Refresh)
 - [Support Links](Support-Links)
 - [Theme Colors](Theme-Colors)
+- [Theme Borders](Theme-Borders)
 
 ## [Principles][Top]
 
