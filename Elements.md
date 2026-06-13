@@ -50,6 +50,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | [Notes](Notes) | Hover notes, rich notes, text, images, and spacers. |
 | [Dashboard](Dashboard) | Landing dashboard configuration. |
 | [InfoPage](InfoPage) | Static/help pages with text, commands, buttons, and spacers. |
+| [Expandable](Expandable) | Collapsible info-page sections for changelogs, FAQs, and release notes. |
 
 ## [Choosing the Right Element][Top]
 
@@ -68,6 +69,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | Let users reorder entries | [ReorderList](ReorderList) |
 | Add long explanatory hover help | [Notes](Notes) |
 | Create a non-settings help page | [InfoPage](InfoPage) |
+| Add collapsible changelog text | [Expandable](Expandable) |
 | Create a landing overview | [Dashboard](Dashboard) |
 
 ## [Common Control Fields][Top]

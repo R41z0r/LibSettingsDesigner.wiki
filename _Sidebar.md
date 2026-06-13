@@ -30,6 +30,7 @@
 &nbsp; • [ReorderList](ReorderList "ReorderList") \
 &nbsp; • [Notes](Notes "Notes") \
 &nbsp; • [Dashboard](Dashboard "Dashboard") \
+&nbsp; • [Expandable](Expandable "Expandable") \
 &nbsp; • [InfoPage](InfoPage "InfoPage")
 
 **Examples** \
@@ -40,4 +41,5 @@
 &nbsp; • [Dynamic Dropdowns](Dynamic-Dropdowns "Dynamic Dropdowns") \
 &nbsp; • [Nested Database Values](Nested-Database-Values "Nested Database Values") \
 &nbsp; • [Search and New Badges](Search-And-New-Badges "Search and New Badges") \
-&nbsp; • [Runtime Refresh](Runtime-Refresh "Runtime Refresh")
+&nbsp; • [Runtime Refresh](Runtime-Refresh "Runtime Refresh") \
+&nbsp; • [Support Links](Support-Links "Support Links")

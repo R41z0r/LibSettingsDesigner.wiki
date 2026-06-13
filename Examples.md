@@ -19,6 +19,7 @@
 | [Nested Database Values](Nested-Database-Values) | Explicit getters/setters for nested saved-variable tables. |
 | [Search and New Badges](Search-And-New-Badges) | Search aliases, renamed settings, and new-feature badges. |
 | [Runtime Refresh](Runtime-Refresh) | Updating rendered rows after external state changes. |
+| [Support Links](Support-Links) | Discord, GitHub, Ko-fi, website, and support buttons on an info page. |
 
 ## [Suggested Reading Order][Top]
 

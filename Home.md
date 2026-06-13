@@ -52,6 +52,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [ReorderList](ReorderList)
 - [Notes](Notes)
 - [Dashboard](Dashboard)
+- [Expandable](Expandable)
 - [InfoPage](InfoPage)
 
 ## [Examples][Top]
@@ -64,6 +65,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Nested Database Values](Nested-Database-Values)
 - [Search and New Badges](Search-And-New-Badges)
 - [Runtime Refresh](Runtime-Refresh)
+- [Support Links](Support-Links)
 
 ## [Principles][Top]
 
