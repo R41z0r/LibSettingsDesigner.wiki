@@ -43,6 +43,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | [SoundDropdown](SoundDropdown) | Single sound choice with preview support. |
 | [CheckboxDropdown](CheckboxDropdown) | Boolean setting plus related dropdown. |
 | [ReorderList](ReorderList) | Ordered editable list. |
+| [Custom](Custom) | Host-rendered controls or pages with library-owned navigation and lifecycle. |
 
 ## [Content Elements][Top]
 
@@ -68,6 +69,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | Pick and preview a sound | [SoundDropdown](SoundDropdown) |
 | Toggle plus related mode/threshold | [CheckboxDropdown](CheckboxDropdown) |
 | Let users reorder entries | [ReorderList](ReorderList) |
+| Host a specialized editor | [Custom](Custom) |
 | Add long explanatory hover help | [Notes](Notes) |
 | Create a non-settings help page | [InfoPage](InfoPage) |
 | Add collapsible changelog text | [Expandable](Expandable) |

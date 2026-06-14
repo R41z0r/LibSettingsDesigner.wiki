@@ -29,6 +29,7 @@
 &nbsp; • [SoundDropdown](SoundDropdown "SoundDropdown") \
 &nbsp; • [CheckboxDropdown](CheckboxDropdown "CheckboxDropdown") \
 &nbsp; • [ReorderList](ReorderList "ReorderList") \
+&nbsp; • [Custom](Custom "Custom Hosting") \
 &nbsp; • [Notes](Notes "Notes") \
 &nbsp; • [Dashboard](Dashboard "Dashboard") \
 &nbsp; • [Expandable](Expandable "Expandable") \
@@ -43,6 +44,7 @@
 &nbsp; • [Nested Database Values](Nested-Database-Values "Nested Database Values") \
 &nbsp; • [Search and New Badges](Search-And-New-Badges "Search and New Badges") \
 &nbsp; • [Runtime Refresh](Runtime-Refresh "Runtime Refresh") \
+&nbsp; • [Custom Hosted Editors](Custom-Hosted-Editors "Custom Hosted Editors") \
 &nbsp; • [Support Links](Support-Links "Support Links") \
 &nbsp; • [Theme Colors](Theme-Colors "Theme Colors") \
 &nbsp; • [Theme Borders](Theme-Borders "Theme Borders")

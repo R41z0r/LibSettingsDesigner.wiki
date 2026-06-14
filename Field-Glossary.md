@@ -120,9 +120,12 @@ app:RegisterPage(data)
 | `newTagID` | string | New badge tag for the page. |
 | `onOpen` | function | Called as `onOpen(page, app, state)` when the page opens. |
 | `order` | number | Sort order. |
-| `layout` | string | Use `"info"` for static/help pages. |
+| `layout` | string | Use `"info"` for static/help pages or `"custom"` for host-rendered pages. |
 | `content` | table | Info page content blocks. |
 | `blocks` / `infoBlocks` | table | Alternate info content tables. `blocks` alone does not select info-page rendering. |
+| `searchEntries` | table | Search-only child entries for custom/action pages. |
+| `render`, `refresh`, `release` | function | Custom page hosting callbacks. |
+| `getHeight` | function | Dynamic height for custom pages. |
 | `visible`, `isVisible`, `visibleWhen` | boolean/function | Show gates. |
 | `hidden`, `hiddenWhen` | boolean/function | Hide gates. |
 
@@ -254,11 +257,12 @@ app:RegisterControl("interface.names", {
 | Input | `numeric`, `min`, `max`, `maxChars`, `multiline`, `readOnly` | [Input](Input) |
 | Button | `buttonText`, `onClick`, `setValue` | [Button](Button) |
 | ColorPicker | `getColor`, `setColor`, `hasOpacity` | [ColorPicker](ColorPicker) |
-| ColorPalette | `entries`, `getColor`, `setColor`, `hasOpacity`, `colorizeLabel` | [ColorPalette](ColorPalette) |
+| ColorPalette | `entries`, `getColor`, `setColor`, `hasOverride`, `clearColor`, `getInheritedColor` | [ColorPalette](ColorPalette) |
 | ColorOverrides | Legacy alias for ColorPalette. | [ColorOverrides](ColorOverrides) |
 | SoundDropdown | `soundResolver`, `previewSoundFunc`, `playbackChannel` | [SoundDropdown](SoundDropdown) |
 | CheckboxDropdown | `dropdownKey`, `dropdownList`, `dropdownOrder`, `dropdownDefault` | [CheckboxDropdown](CheckboxDropdown) |
-| ReorderList | `getEntries`, `moveEntry`, `removeEntry`, `setEntryFormat` | [ReorderList](ReorderList) |
+| ReorderList | `getEntries`, `moveEntry`, `showAddButton`, `showRemoveButton`, `entryToggle`, `rowActions` | [ReorderList](ReorderList) |
+| Custom | `type = "custom"`, `render`, `refresh`, `release`, `getHeight`, `rowHeight` | [Custom](Custom) |
 | Notes | `note`, `notes`, `richNote`, `richNotes`, `blocks` | [Notes](Notes) |
 | Dashboard | `hero`, `cards`, `status`, `features`, `newEntries` | [Dashboard](Dashboard) |
 | InfoPage | `layout = "info"`, `content`, `entries` | [InfoPage](InfoPage) |

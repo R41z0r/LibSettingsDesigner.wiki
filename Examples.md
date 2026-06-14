@@ -19,6 +19,7 @@
 | [Nested Database Values](Nested-Database-Values) | Explicit getters/setters for nested saved-variable tables. |
 | [Search and New Badges](Search-And-New-Badges) | Search aliases, renamed settings, and new-feature badges. |
 | [Runtime Refresh](Runtime-Refresh) | Updating rendered rows after external state changes. |
+| [Custom Hosted Editors](Custom-Hosted-Editors) | Host complex editors, record lists, and table-like pages inside the settings center. |
 | [Support Links](Support-Links) | Discord, GitHub, Ko-fi, website, and support buttons on an info page. |
 | [Theme Colors](Theme-Colors) | Global UI chrome color overrides with per-key fallback to defaults. |
 | [Theme Borders](Theme-Borders) | Backdrop border asset overrides with per-zone fallback to defaults. |
