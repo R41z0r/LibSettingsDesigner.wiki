@@ -69,6 +69,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Runtime Refresh](Runtime-Refresh)
 - [Custom Hosted Editors](Custom-Hosted-Editors)
 - [Support Links](Support-Links)
+- [Flexible Layouts](Flexible-Layouts)
 - [Theme Colors](Theme-Colors)
 - [Theme Borders](Theme-Borders)
 

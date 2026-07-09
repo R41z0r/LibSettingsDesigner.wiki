@@ -52,5 +52,6 @@
 &nbsp;&nbsp; • [Custom Hosted Editors](Custom-Hosted-Editors "Custom Hosted Editors") \
 &nbsp; **Polish** \
 &nbsp;&nbsp; • [Support Links](Support-Links "Support Links") \
+&nbsp;&nbsp; • [Flexible Layouts](Flexible-Layouts "Flexible Layouts") \
 &nbsp;&nbsp; • [Theme Colors](Theme-Colors "Theme Colors") \
 &nbsp;&nbsp; • [Theme Borders](Theme-Borders "Theme Borders")
