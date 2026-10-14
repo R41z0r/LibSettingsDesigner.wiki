@@ -49,6 +49,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 
 | Element | Purpose |
 | :------ | :------ |
+| [InlineHint](InlineHint) | Always-visible guidance spanning control columns. |
 | [Notes](Notes) | Hover notes, rich notes, text, images, and spacers. |
 | [Dashboard](Dashboard) | Landing dashboard configuration. |
 | [InfoPage](InfoPage) | Static/help pages with text, commands, buttons, and spacers. |
@@ -70,6 +71,7 @@ For all shared fields and aliases, see [Field Glossary](Field-Glossary).
 | Toggle plus related mode/threshold | [CheckboxDropdown](CheckboxDropdown) |
 | Let users reorder entries | [ReorderList](ReorderList) |
 | Host a specialized editor | [Custom](Custom) |
+| Keep guidance visible without hovering | [InlineHint](InlineHint) |
 | Add long explanatory hover help | [Notes](Notes) |
 | Create a non-settings help page | [InfoPage](InfoPage) |
 | Add collapsible changelog text | [Expandable](Expandable) |

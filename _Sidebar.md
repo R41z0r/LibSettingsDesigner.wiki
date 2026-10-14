@@ -36,6 +36,7 @@
 &nbsp;&nbsp; • [ColorOverrides](ColorOverrides "ColorOverrides Legacy Alias") \
 &nbsp;&nbsp; • [ReorderList](ReorderList "ReorderList") \
 &nbsp;&nbsp; • [Expandable](Expandable "Expandable") \
+&nbsp;&nbsp; • [InlineHint](InlineHint "Inline Hint") \
 &nbsp;&nbsp; • [Notes](Notes "Notes")
 
 **Examples** \

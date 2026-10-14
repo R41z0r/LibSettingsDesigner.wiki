@@ -39,6 +39,7 @@ wrapper bridges, documenting elements, or validating changes.
 - [Category](Category)
 - [Page](Page)
 - [Group](Group)
+- [InlineHint](InlineHint)
 - [Toggle](Toggle)
 - [Slider](Slider)
 - [Dropdown](Dropdown)
